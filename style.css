@@ -1,0 +1,592 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fefaf5;
+    color: #1e1a15;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Header Styles */
+.site-header {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,245,0.98);
+    backdrop-filter: blur(2px);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem 0;
+}
+
+.logo-main {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #C33764, #1D2671);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.logo-tag {
+    font-size: 0.75rem;
+    font-weight: 500;
+    background: #f0e7db;
+    padding: 0.2rem 0.6rem;
+    border-radius: 40px;
+    color: #4a2e2a;
+    margin-left: 0.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #2c241e;
+    transition: 0.2s;
+    font-size: 1rem;
+    padding-bottom: 4px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #C33764;
+    border-bottom: 2px solid #C33764;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(105deg, #f9ede2 0%, #f4e2d4 100%);
+    border-radius: 2rem;
+    margin: 2rem 0 3rem;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.host-name {
+    color: #C33764;
+    border-left: 4px solid #C33764;
+    padding-left: 1rem;
+    margin: 1rem 0;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #1D2671;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #C33764;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #1D2671;
+    color: #1D2671;
+}
+
+.btn-outline:hover {
+    background: #1D2671;
+    color: white;
+}
+
+/* Section Titles */
+.section-title, .page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 2.5rem 0 1.5rem;
+    border-left: 6px solid #C33764;
+    padding-left: 1rem;
+}
+
+.page-description {
+    margin-bottom: 2rem;
+    color: #5e4b3c;
+    font-size: 1.1rem;
+}
+
+/* Episode Grid */
+.episode-grid, .episodes-list, .host-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.episode-card {
+    background: white;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    transition: transform 0.25s;
+}
+
+.episode-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+}
+
+.episode-media {
+    background: #f0e2d6;
+    padding: 1rem;
+    text-align: center;
+}
+
+audio {
+    width: 100%;
+    outline: none;
+    border-radius: 60px;
+}
+
+.episode-info {
+    padding: 1.5rem;
+}
+
+.episode-info h3 {
+    margin-bottom: 0.5rem;
+    color: #1D2671;
+}
+
+/* Episode List Items */
+.episode-item {
+    display: flex;
+    gap: 1.5rem;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.episode-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #C33764;
+    min-width: 70px;
+}
+
+.episode-details {
+    flex: 1;
+}
+
+.episode-date {
+    color: #888;
+    font-size: 0.85rem;
+    margin: 0.5rem 0;
+}
+
+.episode-tags {
+    margin-top: 0.8rem;
+}
+
+.episode-tags span {
+    display: inline-block;
+    background: #f0e7db;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    margin-right: 0.5rem;
+}
+
+/* Host Cards */
+.host-card {
+    background: white;
+    border-radius: 1.2rem;
+    text-align: center;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.host-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    border: 3px solid #C33764;
+}
+
+.host-title {
+    color: #C33764;
+    font-weight: 600;
+    margin: 0.5rem 0;
+}
+
+.host-social {
+    margin-top: 1rem;
+}
+
+.host-social a {
+    color: #1D2671;
+    margin: 0 0.5rem;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+
+.host-social a:hover {
+    color: #C33764;
+}
+
+/* Image Gallery */
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.gallery-img {
+    flex: 1 1 200px;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.gallery-img img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 0.3rem;
+    color: #5e4b3c;
+}
+
+/* Video Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.video-card {
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Event List */
+.event-list, .values-list {
+    list-style: none;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+}
+
+.event-list li, .values-list li {
+    margin-bottom: 0.8rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.event-list li:before {
+    content: "🎧";
+    position: absolute;
+    left: -0.5rem;
+}
+
+/* News Grid */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.news-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.news-card h3 {
+    color: #1D2671;
+    margin-bottom: 0.5rem;
+}
+
+/* Detail Page */
+.detail-card {
+    background: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.episode-header {
+    margin-bottom: 2rem;
+}
+
+.episode-badge {
+    display: inline-block;
+    background: #C33764;
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.episode-meta {
+    color: #888;
+    margin-top: 0.5rem;
+}
+
+.show-notes {
+    background: #f9f2ec;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    margin: 1.5rem 0;
+}
+
+.show-notes h2, .show-notes h3 {
+    margin: 1rem 0 0.5rem;
+    color: #1D2671;
+}
+
+.show-notes ul, .related-links ul {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.related-links {
+    margin-top: 2rem;
+}
+
+.related-links a {
+    color: #C33764;
+    text-decoration: none;
+}
+
+.related-links a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Page */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.contact-form-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #2c241e;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid #ddd2c6;
+    border-radius: 1rem;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    background: #C33764;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background: #1D2671;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.info-card h3 {
+    color: #1D2671;
+    margin-bottom: 1rem;
+}
+
+.info-card i {
+    color: #C33764;
+    margin-right: 0.5rem;
+}
+
+.social-links a {
+    color: #1D2671;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.social-links a:hover {
+    color: #C33764;
+}
+
+.map-container {
+    margin: 2rem 0;
+}
+
+.map-container h3 {
+    margin-bottom: 1rem;
+    color: #1D2671;
+}
+
+/* Team Section */
+.team-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    margin: 2rem 0;
+}
+
+.team-section h2 {
+    color: #1D2671;
+    margin-bottom: 1rem;
+}
+
+/* Footer */
+.site-footer {
+    background: #1e1a15;
+    color: #e2dcd5;
+    padding: 3rem 0 1.5rem;
+    margin-top: 4rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.footer-section h4 {
+    margin-bottom: 1rem;
+    color: #C33764;
+}
+
+.footer-section p {
+    line-height: 1.6;
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.85rem;
+    border-top: 1px solid #3a2e28;
+    padding-top: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1.2rem;
+    }
+    
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .episode-item {
+        flex-direction: column;
+    }
+    
+    .episode-number {
+        text-align: center;
+    }
+    
+    .section-title, .page-title {
+        font-size: 1.5rem;
+    }
+}
